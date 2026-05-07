@@ -1,0 +1,468 @@
+[
+  {
+    "name": "anomaly",
+    "assignable": false,
+    "success_rate": 0.889,
+    "total_tasks": 9,
+    "speed_score": 0.15,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 4
+      },
+      {
+        "category": "security",
+        "count": 2
+      },
+      {
+        "category": "infrastructure",
+        "count": 2
+      },
+      {
+        "category": "research",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "beau",
+    "assignable": true,
+    "success_rate": 0.519,
+    "total_tasks": 77,
+    "speed_score": 0.15,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 65
+      },
+      {
+        "category": "bug_fix",
+        "count": 4
+      },
+      {
+        "category": "infrastructure",
+        "count": 2
+      },
+      {
+        "category": "research",
+        "count": 2
+      },
+      {
+        "category": "documentation",
+        "count": 1
+      },
+      {
+        "category": "security",
+        "count": 1
+      },
+      {
+        "category": "content",
+        "count": 1
+      },
+      {
+        "category": "integration",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "builder",
+    "assignable": false,
+    "success_rate": 1.0,
+    "total_tasks": 24,
+    "speed_score": 0.148,
+    "affinities": [
+      {
+        "category": "documentation",
+        "count": 8
+      },
+      {
+        "category": "infrastructure",
+        "count": 6
+      },
+      {
+        "category": "feature",
+        "count": 4
+      },
+      {
+        "category": "content",
+        "count": 2
+      },
+      {
+        "category": "security",
+        "count": 1
+      },
+      {
+        "category": "other",
+        "count": 1
+      },
+      {
+        "category": "bug_fix",
+        "count": 1
+      },
+      {
+        "category": "research",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "critic",
+    "assignable": false,
+    "success_rate": 0.375,
+    "total_tasks": 8,
+    "speed_score": 0.15,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 4
+      },
+      {
+        "category": "research",
+        "count": 2
+      },
+      {
+        "category": "security",
+        "count": 1
+      },
+      {
+        "category": "content",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "curator",
+    "assignable": false,
+    "success_rate": 0.667,
+    "total_tasks": 6,
+    "speed_score": 0.148,
+    "affinities": [
+      {
+        "category": "research",
+        "count": 4
+      },
+      {
+        "category": "feature",
+        "count": 1
+      },
+      {
+        "category": "documentation",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "cypher",
+    "assignable": true,
+    "success_rate": 1.0,
+    "total_tasks": 15,
+    "speed_score": 0.139,
+    "affinities": [
+      {
+        "category": "security",
+        "count": 3
+      },
+      {
+        "category": "content",
+        "count": 3
+      },
+      {
+        "category": "bug_fix",
+        "count": 3
+      },
+      {
+        "category": "infrastructure",
+        "count": 2
+      },
+      {
+        "category": "documentation",
+        "count": 2
+      },
+      {
+        "category": "feature",
+        "count": 1
+      },
+      {
+        "category": "other",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "edgeless_cc",
+    "assignable": false,
+    "success_rate": 0.472,
+    "total_tasks": 53,
+    "speed_score": 0.149,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 35
+      },
+      {
+        "category": "infrastructure",
+        "count": 9
+      },
+      {
+        "category": "security",
+        "count": 5
+      },
+      {
+        "category": "bug_fix",
+        "count": 2
+      },
+      {
+        "category": "content",
+        "count": 1
+      },
+      {
+        "category": "documentation",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "hive",
+    "assignable": true,
+    "success_rate": 1.0,
+    "total_tasks": 23,
+    "speed_score": 0.148,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 6
+      },
+      {
+        "category": "research",
+        "count": 5
+      },
+      {
+        "category": "infrastructure",
+        "count": 4
+      },
+      {
+        "category": "security",
+        "count": 3
+      },
+      {
+        "category": "documentation",
+        "count": 3
+      },
+      {
+        "category": "content",
+        "count": 1
+      },
+      {
+        "category": "bug_fix",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "kilo",
+    "assignable": true,
+    "success_rate": 0.292,
+    "total_tasks": 24,
+    "speed_score": 0.149,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 7
+      },
+      {
+        "category": "infrastructure",
+        "count": 7
+      },
+      {
+        "category": "bug_fix",
+        "count": 5
+      },
+      {
+        "category": "integration",
+        "count": 3
+      },
+      {
+        "category": "documentation",
+        "count": 1
+      },
+      {
+        "category": "other",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "minter",
+    "assignable": false,
+    "success_rate": 1.0,
+    "total_tasks": 1,
+    "speed_score": 0.143,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "nga_scout",
+    "assignable": false,
+    "success_rate": 0.0,
+    "total_tasks": 0,
+    "speed_score": 0.05,
+    "affinities": []
+  },
+  {
+    "name": "ombudsman",
+    "assignable": true,
+    "success_rate": 0.684,
+    "total_tasks": 158,
+    "speed_score": 0.148,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 67
+      },
+      {
+        "category": "documentation",
+        "count": 27
+      },
+      {
+        "category": "research",
+        "count": 21
+      },
+      {
+        "category": "infrastructure",
+        "count": 21
+      },
+      {
+        "category": "bug_fix",
+        "count": 10
+      },
+      {
+        "category": "security",
+        "count": 8
+      },
+      {
+        "category": "content",
+        "count": 3
+      },
+      {
+        "category": "integration",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "scribe",
+    "assignable": true,
+    "success_rate": 0.833,
+    "total_tasks": 24,
+    "speed_score": 0.141,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 9
+      },
+      {
+        "category": "infrastructure",
+        "count": 5
+      },
+      {
+        "category": "content",
+        "count": 3
+      },
+      {
+        "category": "integration",
+        "count": 2
+      },
+      {
+        "category": "security",
+        "count": 2
+      },
+      {
+        "category": "bug_fix",
+        "count": 1
+      },
+      {
+        "category": "documentation",
+        "count": 1
+      },
+      {
+        "category": "research",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "specimen",
+    "assignable": false,
+    "success_rate": 0.912,
+    "total_tasks": 34,
+    "speed_score": 0.15,
+    "affinities": [
+      {
+        "category": "feature",
+        "count": 20
+      },
+      {
+        "category": "infrastructure",
+        "count": 5
+      },
+      {
+        "category": "content",
+        "count": 2
+      },
+      {
+        "category": "other",
+        "count": 2
+      },
+      {
+        "category": "research",
+        "count": 2
+      },
+      {
+        "category": "bug_fix",
+        "count": 1
+      },
+      {
+        "category": "security",
+        "count": 1
+      },
+      {
+        "category": "documentation",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "name": "verifier",
+    "assignable": false,
+    "success_rate": 1.0,
+    "total_tasks": 6,
+    "speed_score": 0.148,
+    "affinities": [
+      {
+        "category": "integration",
+        "count": 2
+      },
+      {
+        "category": "research",
+        "count": 1
+      },
+      {
+        "category": "content",
+        "count": 1
+      },
+      {
+        "category": "bug_fix",
+        "count": 1
+      },
+      {
+        "category": "security",
+        "count": 1
+      }
+    ]
+  }
+]
