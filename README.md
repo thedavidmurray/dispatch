@@ -31,3 +31,17 @@ print(d.context("Fix the auth bug"))   # injectable prompt string
 result = d.route("Fix the auth bug")   # structured result object
 print(result.best.agent)               # top-ranked agent name
 ```
+
+## Cost-Aware Routing (new)
+
+Dispatch now supports cost-aware model routing via the `scorer` and `router` modules.
+
+```python
+from dispatch import Score, score_agent, route, RouterConfig
+
+config = RouterConfig(cost_weight=0.4)
+result = route(agents, "research task", config=config)
+print(result.best_agent)  # top-ranked agent by cost+performance
+```
+
+See `dispatch/scorer.py` and `dispatch/router.py` for the full API.

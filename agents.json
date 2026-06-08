@@ -1,0 +1,90 @@
+{
+  "agents": [
+    {
+      "id": "gpt-4o",
+      "name": "GPT-4o",
+      "categories": ["architecture", "coding", "analysis"],
+      "performance": {
+        "architecture": 0.95,
+        "coding": 0.92,
+        "analysis": 0.90,
+        "research": 0.88,
+        "routine": 0.85
+      },
+      "cost": {
+        "dollars_per_1m_tokens": 5.00
+      }
+    },
+    {
+      "id": "gpt-4o-mini",
+      "name": "GPT-4o Mini",
+      "categories": ["routine", "coding", "research"],
+      "performance": {
+        "architecture": 0.75,
+        "coding": 0.85,
+        "analysis": 0.82,
+        "research": 0.80,
+        "routine": 0.88
+      },
+      "cost": {
+        "dollars_per_1m_tokens": 0.60
+      }
+    },
+    {
+      "id": "claude-sonnet-4",
+      "name": "Claude Sonnet 4",
+      "categories": ["research", "analysis", "architecture"],
+      "performance": {
+        "architecture": 0.93,
+        "coding": 0.90,
+        "analysis": 0.94,
+        "research": 0.92,
+        "routine": 0.84
+      },
+      "cost": {
+        "dollars_per_1m_tokens": 3.00
+      }
+    },
+    {
+      "id": "llama-3-70b",
+      "name": "Llama 3 70B",
+      "categories": ["research", "routine", "coding"],
+      "performance": {
+        "architecture": 0.70,
+        "coding": 0.78,
+        "analysis": 0.75,
+        "research": 0.80,
+        "routine": 0.82
+      },
+      "cost": {
+        "dollars_per_1m_tokens": 0.40
+      }
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "name": "Gemini 2.5 Pro",
+      "categories": ["architecture", "coding", "analysis", "research"],
+      "performance": {
+        "architecture": 0.94,
+        "coding": 0.93,
+        "analysis": 0.91,
+        "research": 0.90,
+        "routine": 0.86
+      },
+      "cost": {
+        "dollars_per_1m_tokens": 1.25
+      }
+    }
+  ],
+  "cost_tiers": {
+    "routine": {
+      "performance_threshold": 0.80
+    },
+    "research": {
+      "performance_threshold": 0.82
+    },
+    "architecture": {
+      "performance_threshold": 0.90
+    }
+  }
+}
